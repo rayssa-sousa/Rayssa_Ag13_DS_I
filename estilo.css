@@ -1,0 +1,49 @@
+/* Fundo da página */
+
+body{
+    background-color: #f0f0f0;
+    font-family: Arial;
+}
+
+/* Título principal */
+
+#titulo-principal{
+    text-align: center;
+    color: darkred;
+    font-size: 3em;
+    margin: 20px;
+}
+
+/* Container Flexbox */
+
+.container{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+}
+
+/* Colunas */
+
+.coluna{
+    flex-grow: 1;
+    background-color: white;
+    margin: 1%;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/* Imagens */
+
+img{
+    width: 100%;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+/* Parágrafos */
+
+p{
+    margin-top: 10px;
+    margin-bottom: 20px;
+    text-align: justify;
+}
